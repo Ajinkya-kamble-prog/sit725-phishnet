@@ -1,0 +1,16 @@
+{
+  "name": "phishnet",
+  "version": "1.0.0",
+  "description": "PhishNet - Campus Phishing Reporting & Alert Portal (SIT725 4.2P)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "author": "Ajinkya",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}

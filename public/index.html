@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishNet - Campus Phishing Reporting Portal</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="indigo darken-3">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo"><i class="material-icons">security</i>PhishNet</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h5 class="section-title">Report a Suspicious Email</h5>
+    <div class="card-panel">
+      <form id="reportForm">
+        <div class="row">
+          <div class="input-field col s12 m6">
+            <input id="reporterEmail" type="email" required>
+            <label for="reporterEmail">Your Deakin Email</label>
+          </div>
+          <div class="input-field col s12 m6">
+            <select id="threatLevel">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+            <label>Threat Level</label>
+          </div>
+          <div class="input-field col s12">
+            <input id="emailSubject" type="text" required>
+            <label for="emailSubject">Email Subject</label>
+          </div>
+          <div class="input-field col s12">
+            <input id="suspiciousUrl" type="text" required>
+            <label for="suspiciousUrl">Suspicious Link</label>
+          </div>
+        </div>
+        <button class="btn indigo waves-effect" type="submit">
+          Submit Report <i class="material-icons right">send</i>
+        </button>
+      </form>
+    </div>
+
+    <h5 class="section-title">Recent Phishing Reports</h5>
+    <div class="row" id="reportList"></div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
